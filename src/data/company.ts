@@ -1,0 +1,40 @@
+export const COMPANY = {
+  name: "Johnson & Sons Plumbing",
+  founder: "Steven Johnson",
+  yearsInBusiness: 30,
+  established: 2021,
+  phone: "(941) 879-6430",
+  email: "info@johnsonandsonsplumbing.com",
+  address: "Sarasota, FL",
+  coordinates: {
+    lat: 27.3364,
+    lng: -82.5326,
+  },
+  hours: {
+    mon: "7:00 AM - 5:00 PM",
+    tue: "7:00 AM - 5:00 PM",
+    wed: "7:00 AM - 5:00 PM",
+    thu: "7:00 AM - 5:00 PM",
+    fri: "7:00 AM - 5:00 PM",
+    sat: "9:00 AM - 2:00 PM",
+    sun: "Closed",
+    emergency: "24/7 Available",
+  },
+  serviceAreas: [
+    "Sarasota",
+    "Bradenton",
+    "Palmetto",
+    "Lakewood Ranch",
+    "Palmer Ranch",
+    "Siesta Key",
+  ],
+  socials: {
+    facebook: "https://facebook.com/johnsonandsonsplumbing",
+    instagram: "https://instagram.com/johnsonandsonsplumbing",
+  },
+  licenses: {
+    certified: true,
+    insured: true,
+    bonded: true,
+  },
+}
